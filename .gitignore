@@ -1,0 +1,16 @@
+# Ignore everything by default
+/*
+
+# But keep meta-prompts folder
+!meta-prompts/
+
+# Keep the readme-generator proof-of-concept folder
+!readme-generator/
+
+# Keep gitignore file itself
+!.gitignore
+
+# Keep README files
+!README.md
+
+# Keep this comment so the file isn't empty
